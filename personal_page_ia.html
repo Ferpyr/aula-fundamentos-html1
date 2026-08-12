@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>my page</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px;
+
+            background: linear-gradient(
+                135deg,
+                rgb(220, 20, 73),
+                rgb(120, 10, 45)
+            );
+
+            font-family: "Comic Neue", cursive;
+            color: whitesmoke;
+        }
+
+        .bio {
+            width: 100%;
+            max-width: 550px;
+
+            padding: 40px;
+
+            background-color: rgb(20, 20, 20);
+
+            border-radius: 20px;
+
+            text-align: center;
+
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            margin-bottom: 25px;
+
+            font-size: 2.3rem;
+        }
+
+        h2 {
+            margin: 25px 0 15px;
+
+            font-size: 1.5rem;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border: 5px solid rgb(220, 20, 73);
+
+            box-shadow: 0 0 25px rgba(220, 20, 73, 0.5);
+        }
+
+        p {
+            padding: 20px;
+
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        ul {
+            list-style: none;
+
+            display: flex;
+            flex-direction: column;
+
+            gap: 10px;
+
+            padding: 0 20px;
+        }
+
+        li a {
+            display: block;
+
+            padding: 12px;
+
+            color: whitesmoke;
+
+            text-decoration: none;
+
+            background-color: rgb(40, 40, 40);
+
+            border-radius: 10px;
+
+            transition: 0.3s;
+        }
+
+        li a:hover {
+            background-color: rgb(220, 20, 73);
+
+            transform: translateY(-3px);
+
+            box-shadow: 0 5px 15px rgba(220, 20, 73, 0.3);
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+
+            gap: 20px;
+
+            margin-top: 25px;
+        }
+
+        .social-link {
+            width: 65px;
+            height: 65px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background-color: white;
+
+            border-radius: 15px;
+
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            transform: translateY(-5px) scale(1.05);
+
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .logos {
+            width: 40px;
+            height: 40px;
+
+            object-fit: contain;
+
+            border: none;
+
+            border-radius: 0;
+
+            box-shadow: none;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .bio {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            img {
+                width: 170px;
+                height: 170px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bio">
+
+        <h1>Olá, eu sou o Fernando</h1>
+
+        <img src="foto.png" alt="Minha foto">
+
+        <p>
+            Tenho 16 anos, sou aluno do SENAI.
+        </p>
+
+        <h2>Minhas Especialidades</h2>
+
+        <ul>
+            <li>
+                <a
+                    target="_blank"
+                    href="https://www.youtube.com/watch?v=v1TWEktlMoM&list=PL5_gN8R0kYQ2icHQnb7wCla0rgNq3-_JP"
+                    rel="noopener noreferrer"
+                >
+                    Jogar
+                </a>
+            </li>
+
+            <li>
+                <a
+                    target="_blank"
+                    href="https://www.youtube.com/watch?v=8mei6uVttho&list=PLHz_AreHm4dmSj0MHol_aoNYCSGFqvfXV"
+                    rel="noopener noreferrer"
+                >
+                    Programação
+                </a>
+            </li>
+        </ul>
+
+        <!--
+        <h2>Meus Hobbies</h2>
+        <ul>
+            <li>Jogar</li>
+            <li>Fazer mods</li>
+            <li>Descansar</li>
+        </ul>
+        <br/>
+        -->
+
+        <div class="socials">
+
+            <a
+                class="social-link"
+                href="https://github.com/Ferpyr"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <img
+                    class="logos"
+                    src="github.png"
+                    alt="GitHub"
+                >
+            </a>
+
+            <a
+                class="social-link"
+                href="https://www.linkedin.com/in/fernando-soldera-takabatake-110561409/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <img
+                    class="logos"
+                    src="linkedin.png"
+                    alt="Linkedin"
+                >
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
